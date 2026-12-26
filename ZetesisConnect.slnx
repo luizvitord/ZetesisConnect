@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Connect.Api/Connect.Api.csproj" />
+    <Project Path="src/Connect.Shared/Connect.Shared.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Empresas/">
+    <Project Path="src/Modules/Empresas/Connect.Empresas.Contracts/Connect.Empresas.Contracts.csproj" />
+    <Project Path="src/Modules/Empresas/Connect.Empresas/Connect.Empresas.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Identidade/">
+    <Project Path="src/Modules/Identidade/Connect.Identidade.Contracts/Connect.Identidade.Contracts.csproj" />
+    <Project Path="src/Modules/Identidade/Connect.Identidade/Connect.Identidade.csproj" />
+  </Folder>
+</Solution>
